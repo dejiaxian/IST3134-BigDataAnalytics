@@ -1,5 +1,6 @@
 # IST3134 Big Data Analytics for the Cloud | Group Assignment (20%)
 Bachelor of Information Systems (Data Analytics) | Y3S9 (Apr-Aug 2025)
+
 <br>
 
 ## Group members:
@@ -21,7 +22,7 @@ The dataset used in this assignment is the "reviews-1230-2345.csv", which is sou
 5. Reflect on the practical considerations of choosing between MapReduce and alternative processing techniques for Big Data tasks.
 
 ## MapReduce Solution
-- covered by De Jia Xian
+- Covered by De Jia Xian
 - The Hadoop-based solution that employs the MapReduce algorithm runs on a cluster of AWS EC2 instances, where it is configured with 1 master node and 2 slave nodes. This solution can be accessed at the "MapReduce_Approach" folder, then follow the instructions in the "MapReduce.sh" file and run the commands line by line.
 
 ## RStudio Solution (non-MapReduce solution)
