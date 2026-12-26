@@ -1,8 +1,6 @@
 # IST3134 Big Data Analytics for the Cloud | Group Assignment (20%)
 Bachelor of Information Systems (Data Analytics) | Y3S9 (Apr-Aug 2025)
 
-<br>
-
 ## Group members:
 1. De Jia Xian (21025887) 
 2. Wong Wan Yi (21031620)
