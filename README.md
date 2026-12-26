@@ -3,8 +3,6 @@ Group members:
 1. De Jia Xian (21025887) 
 2. Wong Wan Yi (21031620)
 
-<br>
-
 ## Background
 This project explores Big Data Analytics in the cloud by implementing and evaluating two different approaches to processing a large dataset: one using the MapReduce framework in a distributed environment (e.g., Hadoop) and another using a non-MapReduce method. The goal is to highlight how each approach handles scalability, parallelism, and performance when working with large-scale data.
 
