@@ -3,6 +3,8 @@ Group members:
 1. De Jia Xian (21025887) 
 2. Wong Wan Yi (21031620)
 
+<br>
+
 ## Background
 This project explores Big Data Analytics in the cloud by implementing and evaluating two different approaches to processing a large dataset: one using the MapReduce framework in a distributed environment (e.g., Hadoop) and another using a non-MapReduce method. The goal is to highlight how each approach handles scalability, parallelism, and performance when working with large-scale data.
 
@@ -25,6 +27,7 @@ The dataset used in this assignment is the "reviews-1230-2345.csv", which is sou
 - Covered by Wong Wan Yi
 - This solution was implemented in RStudio, an IDE for the R language that supports efficient data handling and analysis. The code can be accessed by opening the provided .R file in RStudio, ensuring all required packages are installed and the working directory is set to the dataset’s location by running the commands line by line.
 
+<br>
 
 # Updates
 2026-12-27
