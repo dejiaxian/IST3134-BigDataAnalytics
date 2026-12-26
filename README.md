@@ -16,14 +16,14 @@ The dataset used in this assignment is the "reviews-1230-2345.csv", which is sou
 
 ## MapReduce Solution
 - covered by De Jia Xian
-The Hadoop-based solution that employs the MapReduce algorithm runs on a cluster of AWS EC2 instances, where it is configured with 1 master node and 2 slave nodes. This solution can be accessed at the "MapReduce_Approach" folder, then follow the instructions in the "MapReduce.sh" file and run the commands line by line.
+- The Hadoop-based solution that employs the MapReduce algorithm runs on a cluster of AWS EC2 instances, where it is configured with 1 master node and 2 slave nodes. This solution can be accessed at the "MapReduce_Approach" folder, then follow the instructions in the "MapReduce.sh" file and run the commands line by line.
 
 ## RStudio Solution (non-MapReduce solution)
 - Covered by Wong Wan Yi
-This solution was implemented in RStudio, an IDE for the R language that supports efficient data handling and analysis. The code can be accessed by opening the provided .R file in RStudio, ensuring all required packages are installed and the working directory is set to the dataset’s location by running the commands line by line.
+- This solution was implemented in RStudio, an IDE for the R language that supports efficient data handling and analysis. The code can be accessed by opening the provided .R file in RStudio, ensuring all required packages are installed and the working directory is set to the dataset’s location by running the commands line by line.
 
 
 # Updates
 2026-12-27
-- renamed and restructured folders
-- added "archive" folder to include IST3134 subject-related assignments (these materials are unrelated to the main group assignment.)
+- Renamed and restructured folders
+- Added "archive" folder to include IST3134 subject-related assignments (these materials are unrelated to the main group assignment.)
